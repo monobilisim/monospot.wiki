@@ -1,10 +1,12 @@
 ## OpenSSL Ayarları, log_browser, logimza-imzala.sh ve dhcptibduzenle.sh kurulumu
 
-5651.sh içerisinde SSL sertifikasının sahiplik bilgilerini düzenlemek gerekiyor.
-
+setup.conf içerisinde SSL sertifikasının sahiplik bilgilerini düzenlemek gerekiyor.
 ```sh
-fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/5651.sh
-sh 5651.sh
+fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/setup.conf
+```
+```sh
+fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/setup.sh
+sh setup.sh
 ```
 
 
