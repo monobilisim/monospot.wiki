@@ -6,7 +6,7 @@
 
 ## Monospot devrede mi kontrolü
 ```
-fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/monospot-control.sh -o /sbin/monospot-control.sh
+fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/bin/monospot-control.sh -o /sbin/monospot-control.sh
 chmod +x /sbin/monospot-control.sh
 /sbin/monospot-control.sh
 ```
