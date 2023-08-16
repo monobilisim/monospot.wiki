@@ -3,7 +3,7 @@
 5651.sh içerisinde SSL sertifikasının sahiplik bilgilerini düzenlemek gerekiyor.
 
 ```sh
-fetch https://bitbucket.org/mono/pfsense-5651/raw/master/5651.sh
+fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/5651.sh
 sh 5651.sh
 ```
 
