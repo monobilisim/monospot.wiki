@@ -1,14 +1,16 @@
 ## OpenSSL Ayarları, log_browser, logimza-imzala.sh ve dhcptibduzenle.sh kurulumu
 
-setup.conf içerisinde SSL sertifikasının sahiplik bilgilerini düzenlemek gerekiyor.
-```sh
-fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/setup.conf
-```
+- Script dosyası çekilerek ilk çalıştırmada setup.conf'u çek
 ```sh
 fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/setup.sh
 sh setup.sh
 ```
 
+- Script dosyasını düzenle ve tekrardan scripti çalıştır.
+```sh
+vi setup.conf
+sh setup.sh
+```
 
 - `log_browser.ini` dosyasında sayfaya girmesi engellenecek kullanıcı grubunu ayarla (default = user)
 ## Log İmzalama Betiğinin Devreye Alınması
