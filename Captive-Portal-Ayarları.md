@@ -28,13 +28,6 @@ command: /sbin/monospot-control.sh
 - Dil kısmından değişmesi gereken ifade varsa değiştir (örn: “Kullanıcı adı” yerine “Pasaport No”)
 - `/usr/local/captiveportal/monospot/assets/img` dizininde `captiveportal-logo.png` dosyasını değiştir
 
-## Hotspot giriş ekranının devreye alınması
-
-`/usr/local/captiveportal/index.php` düzenle. 289. satırın başına “//” koyup, hemen altına yeni bir satır ekle
-```
-//portal_reply_page($redirurl, "login",null,$clientmac,$clientip);
-include 'monospot/captiveportal.php';
-```
 ## SMS gönderme
 
 sms dizinindeki farklı servis sağlayıcılar için uyarlanmış `sms.xxxxxxxx.php` dosyasının ismini `sms.php` olarak değiştirip anadizine taşı (bir üst dizin).
