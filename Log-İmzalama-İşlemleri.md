@@ -1,4 +1,4 @@
-## OpenSSL Ayarları, log_browser, logimza-imzala.sh ve dhcptibduzenle.sh kurulumu
+## OpenSSL Ayarları, log_browser, logsigner.sh ve dhcptibduzenle.sh kurulumu
 
 - Script dosyası çekilerek ilk çalıştırmada setup.conf'u çek
 ```sh
@@ -24,7 +24,7 @@ sh setup.sh
     Hour: 23
     mday-month-wday: *
     who: root
-    command: /sbin/logimza-imzala.sh
+    command: /sbin/logsigner.sh
     ```
     ![image: cron add](https://github.com/monobilisim/monospot/assets/60673351/454f6bd7-c33b-4eae-815d-5bb35c2b460b)
     ![image: cron add confirm](https://github.com/monobilisim/monospot/assets/60673351/0e83abc3-51a8-430c-9467-f824b9cda257)
