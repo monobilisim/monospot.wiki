@@ -1,17 +1,14 @@
-## OpenSSL Ayarları, log_browser, logsigner.sh ve dhcptibduzenle.sh kurulumu
-
-- Script dosyası çekilerek ilk çalıştırmada setup.conf'u çek
-```sh
-fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/setup.sh
-sh setup.sh
+## Dosyaların yüklenmesi
 ```
-
-- Script dosyasını düzenle ve tekrardan scripti çalıştır.
-```sh
-vi setup.conf
-sh setup.sh
+fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/logsigner-setup.sh
+sh logsigner-setup.sh
 ```
-- `/usr/local/www/log_browser/log_browser.ini` dosyasında sayfaya girmesi engellenecek kullanıcı grubunu ayarla (default = user)
+- Çekilen logsigner-setup.conf dosyası ihtiyaca göre düzenlenir ve tekrardan .sh dosyası çalıştırılır.
+```
+vi logsigner-setup.conf    
+sh logsigner-setup.sh
+```
+- `/usr/local/www/logbrowser/log_browser.ini` dosyasında sayfaya girmesi engellenecek kullanıcı grubunu ayarla (default = user)
 
 ## İmzalanan Logların Logbrowser ile Doğrulanması 
 Log browser sayfasindan imzalanan loglar doğrulanabilir.
