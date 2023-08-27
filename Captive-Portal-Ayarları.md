@@ -1,7 +1,8 @@
 ## Dosyaların yüklenmesi
 ```
 fetch https://raw.githubusercontent.com/monobilisim/monospot/master/monospot-setup.sh
-sh monospot-setup.sh           # çekilen monospot-setup.conf dosyası herhangi bir editör ile ihtiyaca göre düzenlenir ve tekrardan .sh dosyası çalıştırılır.
+sh monospot-setup.sh           
+vi monospot-setup.conf     # çekilen monospot-setup.conf dosyası ihtiyaca göre düzenlenir ve tekrardan .sh dosyası çalıştırılır.
 sh monospot-setup.sh
 ```
 
