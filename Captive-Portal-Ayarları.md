@@ -1,23 +1,10 @@
 ## Dosyaların yüklenmesi
+```
+fetch https://raw.githubusercontent.com/monobilisim/monospot/master/monospot-setup.sh
+sh monospot-setup.sh           # çekilen monospot-setup.conf dosyası herhangi bir editör ile ihtiyaca göre düzenlenir ve tekrardan .sh dosyası çalıştırılır.
+sh monospot-setup.sh
+```
 
-- `monospot` dizinini `/usr/local/captiveportal/` altına kopyala
-- `ln -s /usr/local/captiveportal/monospot/ /usr/local/www/monospot`
-- `/usr/local/share/pfSense/menu` dizinine `pfSense-Monospot.xml` dosyasını kopyala
-
-## Monospot devrede mi kontrolü
-```
-fetch https://raw.githubusercontent.com/monobilisim/pfsense-5651/master/bin/monospot-control.sh -o /sbin/monospot-control.sh
-chmod +x /sbin/monospot-control.sh
-/sbin/monospot-control.sh
-```
-1. System -> Packages -> Available Packages (/pkg_mgr.php) sayfasından “Cron” paketini kur
-2. Services -> Cron (/packages/cron/cron.php) sayfasını açıp, yeni bir Cron ekliyoruz:
-```
-Minute: @reboot
-hour-mday-month-wday: (boş)
-who: root
-command: /sbin/monospot-control.sh
-```
 ## Hotspot ayarlarının yapılması
 
 - pfSense Services menüsünden Hotspot bağlantısını açıp gereken konfigürasyon dosyalarının otomatik olarak oluşmasını sağla
