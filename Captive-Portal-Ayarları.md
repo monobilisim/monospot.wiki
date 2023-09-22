@@ -11,9 +11,8 @@ sh monospot-setup.sh
 
 ## Hotspot ayarlarının yapılması
 
-- pfSense Services menüsünden Hotspot bağlantısını açıp gereken konfigürasyon dosyalarının otomatik olarak oluşmasını sağla
-- hotspot.ini dosyasını düzenleyip gerekli ayarları yap
-- Ayarlar ekranından SMS, TC Kimlik veya Elle kullanıcı açma’yı seç
+- pfSense Services menüsünden Captive Portal bağlantısını açıp, hotspot adında hotspot oluştur ve gerekli ayarları yap.
+- Services menüsünden Monospot'u aç ve ayarlar ekranından SMS, TC Kimlik veya Elle kullanıcı açma’yı seç
     - (Pasaportla giriş özelliği Elle kullanıcı açma bölümüne aktarıldı. Bunun için TC Kimlik ile birlikte Elle kullanıcı açma da etkinleştirilip Dil’den Kullanıcı adı alanının değiştirilmesi gerekiyor)
 - Ayarlarda kurum adı ve rengini gir
 - Dil kısmından değişmesi gereken ifade varsa değiştir (örn: “Kullanıcı adı” yerine “Pasaport No”)
@@ -21,7 +20,7 @@ sh monospot-setup.sh
 
 ## SMS gönderme
 
-sms dizinindeki farklı servis sağlayıcılar için uyarlanmış `sms.xxxxxxxx.php` dosyasının ismini `sms.php` olarak değiştirip anadizine taşı (bir üst dizin).
+sms dizinindeki farklı servis sağlayıcılar için uyarlanmış `sms.xxxxxxxx.php` dosyasının ismini `sms.php` olarak değiştirip anadizine taşı (bir üst dizin) ve dosyaya gerekli API erişim bilgilerini gir.
 
 ## Yurtdışı SMS gönderimini açma
 
