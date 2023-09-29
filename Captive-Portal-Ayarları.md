@@ -20,7 +20,7 @@ sh monospot-setup.sh
 
 ## SMS gönderme
 
-sms dizinindeki farklı servis sağlayıcılar için uyarlanmış `sms.xxxxxxxx.php` dosyasının ismini `sms.php` olarak değiştirip anadizine taşı (bir üst dizin) ve dosyaya gerekli API erişim bilgilerini gir.
+`/usr/local/captiveportal/monospot/sms` dizinindeki farklı servis sağlayıcılar için uyarlanmış `sms.xxxxxxxx.php` dosyasının ismini `sms.php` olarak değiştirip anadizine taşı (bir üst dizin) ve dosyaya gerekli API erişim bilgilerini gir.
 
 ## Yurtdışı SMS gönderimini açma
 
