@@ -5,7 +5,7 @@ sh monospot-setup.sh
 ```
 - Çekilen monospot-setup.conf dosyası ihtiyaca göre düzenlenir ve tekrardan .sh dosyası çalıştırılır.
 ```
-vi monospot-setup.conf    
+vi monospot/monospot-setup.conf    
 sh monospot-setup.sh
 ```
 
