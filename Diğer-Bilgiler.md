@@ -1,2 +1,0 @@
-## "Warning: Module 'pdo_sqlite' already loaded in Unknown on line 0" uyarısını düzeltme
-/usr/local/etc/php/extensions.ini dosyasında uyarı mesajında belirtilen modülleri başına ";" konup iptal edilir. Uyarı ilgili modülün iki defa çağrılmasından kaynaklanmaktadır.
