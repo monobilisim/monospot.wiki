@@ -1,9 +1,0 @@
-- Captive Portal servisini kapat.
-- pfSense yönetim panelinden Monospot - Ayarlar sayfasını açıp mevcut ayarları bir yere not et.
-- monospot dizininin adını monospot_eski olarak değiştir.
-- Yeni dosyaları monospot dizini altına kopyala.
-- Eski dizinden sms.php dosyasını (ve varsa sms gönderiminde kullanılan ek dosyaları (örn. SmsApi.php)) yeni dizine kopyala.
-- Eski dizinden db/hotspot.db veritabanı dosyasını yeni dizine kopyala.
-- Eski dizinden assets/img/captiveportal-logo.png dosyasını yeni dizine kopyala.
-- pfSense yönetim panelinden Monospot - Ayarlar sayfasını açıp ayarları güncelle.
-- Captive Portal servisini aç.
