@@ -13,9 +13,13 @@ sh monospot-setup.sh
 
 - pfSense Services menüsünden Captive Portal bağlantısını açıp, hotspot adında hotspot oluştur ve gerekli ayarları yap.
 - Services menüsünden Monospot'u aç ve ayarlar ekranından SMS, TC Kimlik veya Elle kullanıcı açma’yı seç
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/da7b2e43-702e-44e6-8828-c434e40bf4ad)
     - (Pasaportla giriş özelliği Elle kullanıcı açma bölümüne aktarıldı. Bunun için TC Kimlik ile birlikte Elle kullanıcı açma da etkinleştirilip Dil’den Kullanıcı adı alanının değiştirilmesi gerekiyor)
 - Ayarlarda kurum adı ve rengini gir
 - Dil kısmından değişmesi gereken ifade varsa değiştir (örn: “Kullanıcı adı” yerine “Pasaport No”)
+    
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/95f57160-ee07-4cba-807b-c36cdca3c50b)
+
 - `/usr/local/captiveportal/monospot/assets/img` dizininde `captiveportal-logo.png` dosyasını değiştir
 
 ## Kısıtlı kullanıcı grubu için erişim izni verme
