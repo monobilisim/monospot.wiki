@@ -12,6 +12,7 @@ sh monospot-setup.sh
 ## Hotspot ayarlarının yapılması
 
 - pfSense Services menüsünden Captive Portal bağlantısını açıp, hotspot adında hotspot oluştur ve gerekli ayarları yap.
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/ae8652a4-dba2-4761-89e6-4581faee7127)
 - Services menüsünden Monospot'u aç ve ayarlar ekranından SMS, TC Kimlik veya Elle kullanıcı açma’yı seç
     ![image](https://github.com/monobilisim/monospot/assets/60673351/da7b2e43-702e-44e6-8828-c434e40bf4ad)
     - (Pasaportla giriş özelliği Elle kullanıcı açma bölümüne aktarıldı. Bunun için TC Kimlik ile birlikte Elle kullanıcı açma da etkinleştirilip Dil’den Kullanıcı adı alanının değiştirilmesi gerekiyor)
