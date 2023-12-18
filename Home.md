@@ -25,4 +25,4 @@ Aşağıdaki belgeler henüz pfSense 2.7.0 ve üzerinden denenmemiş ve GitHub't
   - Sniffer Kurulumu İşlemleri
     - https://bitbucket.org/mono/monospot/wiki/Sniffer_Kurulum_%C4%B0%C5%9Flemleri
 
-Kurulum aynı zamanda https://github.com/monobilisim/log_browser ve https://github.com/monobilisim/pfsense-5651 adresindeki depolara da dayanmaktadır.
+OpenSSL zaman damgası işlemleri https://github.com/monobilisim/log_browser ve https://github.com/monobilisim/pfsense-5651 adresindeki depolara da dayanmaktadır.
