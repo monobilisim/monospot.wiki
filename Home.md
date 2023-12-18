@@ -13,7 +13,7 @@ Kimlik doğrulama süreçlerinde PHP'nin bütün imkânları kullanılabilir, Mi
 
 **İlave Yapılandırmalar**
 
-[[[Log İmzalama İşlemleri]]
+[[Log İmzalama İşlemleri]]
 
 Aşağıdaki belgeler henüz pfSense 2.7.0 ve üzerinden denenmemiş ve GitHub'taki yeni Wiki'ye aktarılmamıştır:
   - Lokal Kimlik Doğrulama için MSSQL Entegrasyonu
