@@ -6,6 +6,7 @@ Monospot, pfSense'in Captive Portal modülünde kimlik doğrulamayı üzerine al
 Kimlik doğrulama süreçlerinde PHP'nin bütün imkânları kullanılabilir, Microsoft SQL, MySQL, OracleDB vb. veritabanlarına bağlantı kurulabilir.
 
 [[1) Monospot Kurulumu]]
+
 [[2) SMS ile Kimlik Doğrulama]]
 
 Aşağıdaki belgeler henüz pfSense 2.7.0 ve üzerinden denenmemiş ve GitHub'taki yeni Wiki'ye aktarılmamıştır:
