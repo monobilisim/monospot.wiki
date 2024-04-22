@@ -12,7 +12,16 @@ sh monospot-setup.sh
 ## Hotspot ayarlarının yapılması
 
 - pfSense Services menüsünden Captive Portal bağlantısını açıp, hotspot adında hotspot oluştur ve gerekli ayarları yap.
-    ![image](https://github.com/monobilisim/monospot/assets/60673351/ae8652a4-dba2-4761-89e6-4581faee7127)
+    - "Enable Captive Portal" kutucuğunu işaretleyin, ve "Interfaces" kısmında LAN'ı seçin.  
+    - Giriş yapıldıktan sonra yönlendirmek istrediğiniz bir site varsa, "After authentication Redirection URL" kısmına ekleyin.  
+    - "MAC Filtering" özelliğini devre dışı bırakın.  
+    - "Authentication" kısmından, "Authentication Server" olarak "Local Database" seçin.
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/ae8652a4-dba2-4761-89e6-4581faee7127)  
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/05c7365d-d49d-480d-8a8e-87a370defb2c)  
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/5726f99b-5950-43ab-a37b-ce3001dbbfa3)  
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/14ac8053-8952-4a84-813e-4f9fe161e01b)  
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/54b4d05f-6600-4d40-aeb7-d555b1edc94a)  
+    ![image](https://github.com/monobilisim/monospot/assets/60673351/8fccb79d-6b61-4937-9174-10b1a26f689c)  
 - Services menüsünden Monospot'u aç ve ayarlar ekranından SMS, TC Kimlik veya Elle kullanıcı açma’yı seç
     ![image](https://github.com/monobilisim/monospot/assets/60673351/da7b2e43-702e-44e6-8828-c434e40bf4ad)
     - (Pasaportla giriş özelliği Elle kullanıcı açma bölümüne aktarıldı. Bunun için TC Kimlik ile birlikte Elle kullanıcı açma da etkinleştirilip Dil’den Kullanıcı adı alanının değiştirilmesi gerekiyor)
